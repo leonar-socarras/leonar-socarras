@@ -3,69 +3,70 @@
   <img alt="Leonar Socarrás Molina. Inteligencia artificial en educación, STEM y diseño universal para el aprendizaje" src="assets/banner-claro.svg" width="100%">
 </picture>
 
-# Leonar Socarrás Molina, PhD
+# Leonar Socarrás Molina, Ph. D.
 
-AI Researcher | NLP | Data Science | Educational Innovation | STEM+ | Inclusive Education (DUA)
+Doctor en Ciencias, mención Gerencia · Magíster en Ingeniería de Control y Automatización · Docente investigador en IA aplicada a la educación
 
-[ORCID 0000-0003-0601-9151](https://orcid.org/0000-0003-0601-9151) · [LinkedIn](https://www.linkedin.com/in/leonarsocarrasmolina/) · leonarsomo@unisabana.edu.co · Valledupar, Colombia
+[Sitio personal](https://leonar-socarras.github.io) · [ORCID 0000-0003-0601-9151](https://orcid.org/0000-0003-0601-9151) · [LinkedIn](https://www.linkedin.com/in/leonarsocarrasmolina/) · lsocarrasm@gmail.com · Valledupar, Colombia
 
-## About me
+## Perfil
 
-I am a Systems Engineer, researcher, and educator with over 20 years of experience in technology, data analysis, and educational innovation.
+Ingeniero de Sistemas con estancia postdoctoral en Gestión de la Ciencia y la Tecnología (URBE, 2025). Trabajé 24 años en Coca-Cola FEMSA (2002 a 2026), donde administré SAP (Basis, SD, BW) y gestioné pedidos e inventario; de ahí viene mi trato directo con los datos y los procesos del sector productivo. Fui instructor del SENA entre 2009 y 2013 en Análisis y Desarrollo de Sistemas de Información.
 
-My work is grounded in a **socio-critical, constructivist, and human-centered perspective**, integrating Artificial Intelligence, Data Science, and Computational Thinking to transform education.
+Desde 2015 soy docente de aula e investigador en la IE Manuel Germán Cuello Gutiérrez de Valledupar. Con el Ministerio TIC y el British Council fui Docente Par Experto de Colombia Programa (2024 a 2026) y Tecnologías para Aprender me seleccionó en 2026 como Formador de Formadores en el uso pedagógico de la IA, nivel superior. Curso la Maestría en Inteligencia Artificial de la Universidad de La Sabana y programo en Python.
 
-I focus on solving real-world problems in vulnerable and diverse educational contexts through the ethical and meaningful use of technology.
+## Líneas de investigación
 
-## Research lines
-
-| | Line | What I work on |
+| | Línea | En qué trabajo |
 |:---:|---|---|
-| <img src="assets/icono-ia-educacion.svg" width="40" alt=""> | **Artificial Intelligence in Education (AIED)** | AI-driven pedagogical innovation; ethical and human-centered AI |
-| <img src="assets/icono-pln.svg" width="40" alt=""> | **Natural Language Processing (NLP)** | Detection of emotions and motivation in students' writing |
-| <img src="assets/icono-ciencia-de-datos.svg" width="40" alt=""> | **Data Science and Statistical Modeling** | Learning analytics for educational decision-making |
-| <img src="assets/icono-stem.svg" width="40" alt=""> | **STEM/STEAM Educational Innovation** | Computational thinking in secondary education |
-| <img src="assets/icono-dua.svg" width="40" alt=""> | **Inclusive Education (DUA, Universal Design for Learning)** | Inclusive models for diverse and neurodivergent learners |
-| <img src="assets/icono-aprendizaje-por-refuerzo.svg" width="40" alt=""> | **Reinforcement Learning** | Coursework in the MSc in AI: tabular Q-Learning and DQN agents |
+| <img src="assets/icono-ia-educacion.svg" width="40" alt=""> | **Inteligencia artificial en educación** | Uso pedagógico y formación docente en IA con enfoque humano |
+| <img src="assets/icono-dua.svg" width="40" alt=""> | **Educación inclusiva (DUA)** | Modelo STEM-DUA 3.0 para la enseñanza de las matemáticas con estudiantes neurotípicos y neurodivergentes |
+| <img src="assets/icono-stem.svg" width="40" alt=""> | **Innovación STEM y pensamiento computacional** | Mediación tecnológica en contextos de conectividad precaria |
+| <img src="assets/icono-ciencia-de-datos.svg" width="40" alt=""> | **Ciencia de datos y gestión del conocimiento** | Analítica de aprendizaje, innovación y modelos aplicados a problemas reales |
+| <img src="assets/icono-aprendizaje-por-refuerzo.svg" width="40" alt=""> | **Aprendizaje por refuerzo y aprendizaje profundo** | Proyectos de la Maestría en IA: Q-Learning, DQN y transferencia desde modelos fundacionales |
 
-**Current research focus:** transformative and inclusive educational models through AI and STEM for diverse and neurodivergent learners.
+## Formación académica
 
-## Academic background
+| Nivel | Año | Título · Institución |
+|---|---|---|
+| Posdoctorado | 2026 | Postdoctorado en Ciencia de Datos · Universidad Dr. José Gregorio Hernández |
+| Posdoctorado | 2026 | Postdoctorado en Gerencia de la Educación Superior · URBE |
+| Posdoctorado | 2025 | Postdoctorado en Gestión de la Ciencia y la Tecnología · URBE |
+| Doctorado | 2026 | Doctorado en Ciencias de la Educación, tesis defendida con calificación Excelente, grado en trámite · URBE |
+| Doctorado | 2024 | Doctor en Ciencias, mención Gerencia (convalidado por el MEN) · URBE |
+| Maestría | 2026 | Magíster en Educación para la Innovación Pedagógica · Areandina |
+| Maestría | 2020 | Magíster en Ingeniería de Control y Automatización (convalidado por el MEN) · URBE |
+| Especialización | 2026 | Especialista en Pedagogía e Investigación en el Aula, distinción Meritoria · Universidad de La Sabana |
+| Especialización | 2023 | Especialista en Pedagogía y Docencia · Areandina |
+| Especialización | 2021 | Especialista en Informática Educativa · Areandina |
+| Pregrado | 2002 | Ingeniero de Sistemas · Universidad de Santander (UDES) |
+| Esp. tecnológica | 2011 | Administración de Bases de Datos y Web Master · SENA |
 
-- Master's Degree in Artificial Intelligence, Universidad de La Sabana (in progress)
-- PhD candidate in Education Sciences
-- PhD in Sciences (Management)
-- Postdoctoral training in Science and Technology Management
-- MSc in Control Engineering and Process Automation
-- Specialist in Educational Informatics
-- Specialist in Pedagogy and Teaching
-- Specialist in Participatory Action Research
+En curso: Maestría en Inteligencia Artificial y Maestría en Pedagogía e Investigación en el Aula, Universidad de La Sabana.
 
-## Technical skills
+## Publicaciones recientes
 
-- **Programming and data:** Python (NumPy, Pandas, Scikit-learn), R and SPSS, data visualization and exploratory data analysis
-- **Artificial intelligence:** machine learning, natural language processing, predictive modeling, reinforcement learning
-- **Tools:** Jupyter Notebook and Google Colab, Git and GitHub, Power BI, Arduino and micro:bit
+- Socarras Molina, L. (2026). Inclusión educativa y aprendizaje matemático en estudiantes neurotípicos y neurodivergentes de séptimo grado. *Encuentro Educacional, 33*(2), 460–479. https://doi.org/10.5281/zenodo.24513775
+- Socarras Molina, L. (2026). El modelo STEM-DUA 3.0: Fundamentos, arquitectura, dispositivos operativos y condiciones de réplica de una matriz de innovación inclusiva para la enseñanza de las matemáticas en contextos de alta vulnerabilidad. *Ciencia Latina Revista Científica Multidisciplinar, 10*(4), 5850–5871. https://doi.org/10.37811/cl_rcm.v10i4.25549
+- Socarras Molina, L. (2026). Mediación tecnológica situada para la enseñanza de las matemáticas en contextos de precariedad conectiva. *Revista Multidisciplinar Epistemología de las Ciencias, 3*(3), 1155–1174. https://doi.org/10.71112/f8j6jp93
+- Socarras Molina, L., González, B., y Robles, K. (2025). Gestión del conocimiento en la educación: Estrategias innovadoras para la gerencia educativa. *SUMMA, 7*(2), 1–10. https://doi.org/10.47666/summa.7.2.10
 
-## Featured projects
+La lista completa está en [ORCID](https://orcid.org/0000-0003-0601-9151) y en la [sección de publicaciones](https://leonar-socarras.github.io/publicaciones.html) de mi sitio.
 
-- **NLP for Educational Analytics.** Analysis of student emotions, motivation, and engagement using NLP techniques.
-- **Legal NLP Engine.** Natural Language Processing system for analyzing contracts and supporting decision-making in fiduciary environments.
-- **AI + STEM Educational Innovation.** Integration of Artificial Intelligence, computational thinking, and electronics in school environments.
-- **Statistical Modeling and Machine Learning.** Comparative analysis of regression models and predictive approaches for data-driven decision-making.
+## Repositorios destacados
 
-## AI-assisted workflow
+| Repositorio | Qué contiene |
+|---|---|
+| [flores-proyecto-integrador](https://github.com/leonar-socarras/flores-proyecto-integrador) | Clasificación de cinco flores con transferencia desde DINOv2, con fichas del modelo y de los datos |
+| [pong_dqn](https://github.com/leonar-socarras/pong_dqn) | Agente Deep Q-Network que aprende Pong a partir de los píxeles de la pantalla |
+| [mountain_car](https://github.com/leonar-socarras/mountain_car) | Q-Learning tabular y DQN en MountainCar-v0, un entorno de recompensa plana |
+| [agente_inversor](https://github.com/leonar-socarras/agente_inversor) | Agente de aprendizaje por refuerzo para invertir en una acción con datos de cierre diario |
+| [rl_games_v2](https://github.com/leonar-socarras/rl_games_v2) | Laboratorio de Q-Learning y DQN con simulador HTML5 que entrena en el navegador |
 
-This repository is set up for [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode), a multi-agent orchestration plugin for Claude Code. Opening it in Claude Code offers to install the plugin; run `/omc-setup` once, then use `/deep-interview`, `/autopilot --workflow plan-build-qa` or `/team` for planned, verified work.
+## Herramientas
 
-## Educational impact
+Python (NumPy, Pandas, Scikit-learn, PyTorch), R y RStudio, SPSS, Power BI, SQL, Jupyter y Colab, Git y GitHub, SAP, Arduino y micro:bit.
 
-Teacher and researcher at IE Manuel Germán Cuello Gutiérrez (Valledupar, Colombia): inclusive strategies based on DUA, STEM+ curricula, integration of AI in secondary education, and promotion of critical, reflective, and transformative learning.
+> La educación, la ciencia y la tecnología deben converger para construir una sociedad más justa, inclusiva y consciente.
 
-## Vision
-
-I aim to contribute to the transformation of education through **ethical, inclusive, and human-centered Artificial Intelligence**, empowering learners as agents of change in their communities.
-
-> "Education, science, and technology must converge to build a more just, inclusive, and conscious society."
-
-<sub>Banner and icons: original SVG files in the assets folder of this repository.</sub>
+<sub>Banner e íconos: archivos SVG originales en la carpeta assets de este repositorio.</sub>
